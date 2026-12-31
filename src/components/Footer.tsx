@@ -22,7 +22,7 @@ export function Footer({ soundEnabled }: FooterProps) {
             <span>EDWARD DANIEL</span>
           </p>
           <p className="font-mono text-xs text-[#d5c7ad]">
-            Computer Science @ BINUS University &bull; Former Freshman Leader &bull; Web, Mobile &amp; 3D Portfolio
+            Computer Science @ BINUS University &bull; Former FL &amp; FP &bull; Web, Mobile &amp; 3D Portfolio
           </p>
           <p className="font-mono text-[11px] text-[#a69678]">
             Crafted with Next.js, TypeScript, and Tailwind CSS.

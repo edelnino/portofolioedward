@@ -71,13 +71,13 @@ export const portfolioData = {
     location: "Jakarta & Bandung, Indonesia",
     phone: "+62 895-3731-73736",
     tagline:
-      "Computer Science undergraduate & former Freshman Leader (FL) at BINUS University crafting full-stack web applications, interactive Three.js portals, and native Android mobile apps.",
+      "Computer Science undergraduate & former Freshman Leader (FL) & Freshman Partner (FP) at BINUS University crafting full-stack web applications, interactive Three.js portals, and native Android mobile apps.",
     about:
-      "I am a Computer Science student at BINUS University (GPA: 3.04/4.00) and former Freshman Leader (FL) for the First Year Program, focused on Full-Stack Web Development and Mobile Engineering. I build applications end to end from React, Next.js, TypeScript, Three.js, Tailwind CSS, and Kotlin (Jetpack Compose) interfaces to Laravel (PHP), Golang, Express.js, Supabase (RLS & Realtime), and MySQL/PostgreSQL databases. Currently seeking 2026 internship opportunities in Full-Stack Web and Mobile Application Development.",
+      "I am a Computer Science student at BINUS University (GPA: 3.04/4.00) and former Freshman Leader (FL) & Freshman Partner (FP) for the First Year Program, focused on Full-Stack Web Development and Mobile Engineering. I build applications end to end from React, Next.js, TypeScript, Three.js, Tailwind CSS, and Kotlin (Jetpack Compose) interfaces to Laravel (PHP), Golang, Express.js, Supabase (RLS & Realtime), and MySQL/PostgreSQL databases. Currently seeking 2026 internship opportunities in Full-Stack Web and Mobile Application Development.",
     traits: [
       { label: "FOCUS", val: "Full-Stack & Mobile" },
       { label: "GUILD", val: "BINUS University" },
-      { label: "LEADERSHIP", val: "Freshman Leader" },
+      { label: "LEADERSHIP", val: "FL & FP (FYP)" },
       { label: "STATUS", val: "Open to Internships" },
     ],
     socials: {
@@ -407,6 +407,14 @@ export const portfolioData = {
       organization: "BINUS University – Student Development Center",
       description:
         "Selected as a Freshman Leader mentoring and guiding 30+ incoming freshmen through academic transition and campus culture adaptation. Delivered orientation seminars on university systems and Binusian core values, led team-building sessions, and provided 1-on-1 peer counseling.",
+      type: "Experience",
+    },
+    {
+      period: "Sept 2025 - Jan 2026",
+      role: "Freshman Partner (FP) — First Year Program",
+      organization: "BINUS University – Student Development Center",
+      description:
+        "Continued mentoring incoming freshmen throughout their first year (semesters 1 and 2) in the First Year Program. Guided students in adapting to BINUS academic systems, campus regulations, and university rhythm while building communication, planning, collaboration, and adaptability skills.",
       type: "Experience",
     },
     {

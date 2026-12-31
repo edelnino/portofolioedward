@@ -26,7 +26,7 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Edward Daniel | Computer Science @ BINUS & Full-Stack Developer",
   description:
-    "Portfolio of Edward Daniel — Computer Science undergraduate at BINUS University & former Freshman Leader (FL). Building full-stack web applications, interactive 3D Three.js portals, Android companion apps, and UI/UX systems.",
+    "Portfolio of Edward Daniel — Computer Science undergraduate at BINUS University & former Freshman Leader (FL) & Freshman Partner (FP). Building full-stack web applications, interactive 3D Three.js portals, Android companion apps, and UI/UX systems.",
   keywords: [
     "Edward Daniel",
     "BINUS University",

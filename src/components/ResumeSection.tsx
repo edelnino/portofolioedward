@@ -76,7 +76,7 @@ export function ResumeSection({ soundEnabled }: ResumeSectionProps) {
               </div>
 
               <div className="bg-[var(--bg-surface)] border border-[var(--border-subtle)] rounded-lg p-4 text-sm text-[var(--text-secondary)] leading-relaxed">
-                Former <strong>Freshman Leader (FL)</strong> at BINUS University First Year Program &amp; Computer Science undergraduate experienced in shipping production-ready full-stack web apps, interactive 3D web portals, and real-time Android/Supabase companions.
+                Former <strong>Freshman Leader (FL)</strong> &amp; <strong>Freshman Partner (FP)</strong> at BINUS University First Year Program &amp; Computer Science undergraduate experienced in shipping production-ready full-stack web apps, interactive 3D web portals, and real-time Android/Supabase companions.
               </div>
 
               <div className="space-y-2.5 pt-1">
@@ -105,7 +105,7 @@ export function ResumeSection({ soundEnabled }: ResumeSectionProps) {
                       <DungeonCheckIcon size={14} />
                     </span>
                     <span>
-                      <strong className="text-[var(--text-primary)]">Leadership &amp; Collaboration:</strong> BINUS Freshman Leader mentoring 30+ incoming students, seminar facilitation, and cross-functional team project delivery.
+                      <strong className="text-[var(--text-primary)]">Leadership &amp; Collaboration:</strong> BINUS Freshman Leader (FL) &amp; Freshman Partner (FP) mentoring 30+ incoming students, seminar facilitation, and cross-functional team project delivery.
                     </span>
                   </li>
                 </ul>

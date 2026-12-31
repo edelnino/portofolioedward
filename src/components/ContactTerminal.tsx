@@ -35,7 +35,7 @@ export function ContactTerminal({ soundEnabled }: ContactTerminalProps) {
       output: [
         `ADVENTURER : ${profile.fullName}`,
         `GUILD      : ${profile.guild} (Computer Science • GPA ${profile.gpa})`,
-        `HONOR      : Former Freshman Leader (FL) — FYP`,
+        `HONOR      : Former Freshman Leader (FL) & Freshman Partner (FP) — FYP`,
         `DISCIPLINE : ${profile.role}`,
         `STATUS     : ${profile.status}`,
         `Click a rune command above or type 'help' below to inspect details.`,

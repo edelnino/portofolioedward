@@ -143,7 +143,7 @@ export function HeroSection({ soundEnabled }: HeroSectionProps) {
                 {profile.fullName}
               </h1>
               <p className="font-mono text-sm sm:text-base text-[var(--accent-gold)] font-medium">
-                {profile.title} &mdash; Former Freshman Leader (FL)
+                {profile.title} &mdash; Former Freshman Leader (FL) &amp; Partner (FP)
               </p>
 
               {/* Arcane Role Terminal Line */}
@@ -175,7 +175,7 @@ export function HeroSection({ soundEnabled }: HeroSectionProps) {
               </div>
               <div data-hero-stat className="dungeon-card rounded-lg px-3 py-2.5">
                 <p className="font-mono text-[10px] text-[var(--text-muted)]">LEADERSHIP</p>
-                <p className="font-bold text-xs text-[var(--accent-gold)] mt-1">Freshman Leader</p>
+                <p className="font-bold text-xs text-[var(--accent-gold)] mt-1">FL &amp; FP (FYP)</p>
               </div>
               <div data-hero-stat className="dungeon-card rounded-lg px-3 py-2.5">
                 <p className="font-mono text-[10px] text-[var(--text-muted)]">CORE STACK</p>

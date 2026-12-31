@@ -30,9 +30,9 @@ const PILLARS = [
   {
     id: "ai" as const,
     title: "Product Leadership & UX",
-    subtitle: "Figma • Freshman Leader • Agile Team",
+    subtitle: "Figma • FL & FP • Agile Team",
     description:
-      "Combining hands-on Figma interactive prototyping and user journey mapping with proven leadership as a BINUS Freshman Leader mentoring 30+ students in communication and teamwork.",
+      "Combining hands-on Figma interactive prototyping and user journey mapping with proven leadership as a BINUS Freshman Leader (FL) and Freshman Partner (FP) mentoring 30+ students in communication, planning, and teamwork.",
     deliverables: ["Figma Prototypes", "User-Centered UX", "Team Facilitation"],
   },
 ];

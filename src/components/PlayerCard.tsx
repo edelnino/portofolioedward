@@ -164,7 +164,7 @@ export function PlayerCard({ soundEnabled }: PlayerCardProps) {
           </div>
           <div className="flex justify-between items-center text-[11px]">
             <span className="text-[var(--text-muted)]">HONOR</span>
-            <span className="text-[var(--accent-arcane)] font-semibold">Freshman Leader</span>
+            <span className="text-[var(--accent-arcane)] font-semibold">FL &amp; FP (FYP)</span>
           </div>
           <div className="flex justify-between items-center text-[11px]">
             <span className="text-[var(--text-muted)]">REALM</span>
